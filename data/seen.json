@@ -59,6 +59,7 @@
   "1e1539eea3be4ce999a3a6472187f690d96aec84",
   "1e1c377670e004fec0787c3710e67b118ba3c87f",
   "1e93ba86b7ae1669fbe51dab04bbc4c453221247",
+  "1f49902c3d3bfeaab846ce7daf8585d99b8d23a4",
   "2070718b427f8bf91bd59867753911fb62518359",
   "21315aba5de258a09ae4f10f0f46a916190e1bc0",
   "2144423e5e4caeacf910447d8e0923290056c400",
@@ -263,6 +264,7 @@
   "8dd8e6bc35ad32eff8fd57bbe04f9c56274f46ed",
   "8ef082e0d287956d1e252b1606af8d42f4e11b1e",
   "8ef977d6239789a84140a268afc45f39deb45964",
+  "907b5b344824c3998f5f8f64a1fc9e72213679da",
   "9189364d4fda8ced7c7c27d0b70ec7adb9ac5ce3",
   "923519c839c137326cec150f20986e906ba708bc",
   "925aef534e91c4fa81028a17497d83107c32ab6e",
@@ -493,11 +495,13 @@
   "https://blog.google/innovation-and-ai/technology/ai/expanding-ai-economy-research-bench/",
   "https://blog.google/innovation-and-ai/technology/ai/full-stack-ai-explainer/",
   "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
   "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-july-2026/",
   "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-june-2026/",
   "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
   "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/",
   "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026/",
+  "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
   "https://blog.google/innovation-and-ai/technology/ai/google-flow-fashion-week/",
   "https://blog.google/innovation-and-ai/technology/ai/google-un-data-commons-platform/",
   "https://blog.google/innovation-and-ai/technology/ai/love-rendered-film/",
@@ -2591,5 +2595,6 @@
   "urn:tag:sec.gov,2008:accession-number=0001652044-26-000043",
   "urn:tag:sec.gov,2008:accession-number=0001652044-26-000059",
   "urn:tag:sec.gov,2008:accession-number=0001652044-26-000066",
-  "urn:tag:sec.gov,2008:accession-number=0001652044-26-000080"
+  "urn:tag:sec.gov,2008:accession-number=0001652044-26-000080",
+  "urn:tag:sec.gov,2008:accession-number=0001652044-26-000091"
 ]
